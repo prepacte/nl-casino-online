@@ -1,0 +1,16 @@
+{
+  "name": "nl-casino-online",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Standalone NL Casino Online web application with Discord OAuth2 and a signed bridge to the existing NL Casino economy.",
+  "main": "server.js",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node --test scripts/*.test.js",
+    "check": "node --check server.js && node --check src/bridge-client.js && node --check integration/discord-bot-bridge/webEconomyBridge.js && node --check public/app.js"
+  }
+}
